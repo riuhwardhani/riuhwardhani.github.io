@@ -477,3 +477,13 @@ a.chip:hover { background: var(--blue); color: #fff; text-decoration: none; }
 .intro .row h3 { margin-top: 3px; }
 @media (max-width: 900px) { .hero .wrap { grid-template-columns: minmax(0, 1fr) 160px; } }
 @media (max-width: 600px) { .hero .wrap { grid-template-columns: minmax(0, 1fr); } }
+
+/* v2.5: bold blue menu; introduction as label-then-paragraph blocks (same on laptop and phone) */
+.nav a { color: var(--blue); font-weight: 600; font-size: 14.5px; letter-spacing: .005em; }
+.nav a:hover, .nav a.active { color: var(--ink); font-weight: 600; }
+.nav a::after { background: var(--green); height: 2.5px; }
+@media (max-width: 980px) { .nav a.active { color: var(--ink); } }
+.intro .row { display: block; padding: 14px 0 16px; }
+.intro .row h3 { margin: 0 0 6px; }
+.intro p { text-align: justify; hyphens: manual; -webkit-hyphens: manual; }
+@media (max-width: 699px) { .intro p { text-align: left; } }
