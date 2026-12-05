@@ -14,6 +14,9 @@
 
   const mail = document.getElementById("mail");
   if (mail) mail.textContent = `${mail.dataset.u}@${mail.dataset.d}`;
+  document.querySelectorAll("a.em").forEach((a) => {
+    const m = `${a.dataset.u}@${a.dataset.d}`; a.textContent = m; a.href = `mailto:${m}`;
+  });
 
   document.querySelectorAll("[data-copy]").forEach((b) => {
     b.addEventListener("click", () => {
