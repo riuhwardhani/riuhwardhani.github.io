@@ -458,3 +458,22 @@ a.chip:hover { background: var(--blue); color: #fff; text-decoration: none; }
 .ref p { font-size: 15px; line-height: 1.6; margin: 0 0 12px; }
 .ref .em { font-size: 15px; font-weight: 500; }
 @media (max-width: 700px) { .refgrid { grid-template-columns: minmax(0, 1fr); } .ref + .ref { border-top: 0; } }
+
+/* v2.4: compact hero, so the name, portrait and all three introduction rows fit in the first screen */
+.hero { padding-top: clamp(24px, 2.6vw, 36px); padding-bottom: clamp(32px, 3.5vw, 48px); }
+.hero .wrap { grid-template-columns: minmax(0, 1fr) 176px; column-gap: clamp(28px, 4vw, 56px); }
+.aff { margin-bottom: 8px; font-size: 13.5px; }
+.hero h1 { font-size: clamp(38px, 4.2vw, 52px); }
+.role { margin-top: 8px; font-size: clamp(16px, 1.4vw, 18px); }
+.h-head .interests { margin: 16px 0 16px; }
+.interests li { font-size: 13.5px; padding: 4px 11px; }
+.ids a { min-height: 40px; padding: 0 16px; }
+.open { margin-top: 12px; }
+.h-photo .mat { padding: 5px; }
+.h-photo figcaption { margin-top: 8px; font-size: 12.5px; line-height: 1.5; }
+.intro { margin-top: clamp(20px, 2.2vw, 28px); }
+.intro .row { grid-template-columns: 190px minmax(0, 1fr); column-gap: 32px; padding: 11px 0; }
+.intro p { font-size: 15.5px; line-height: 1.58; }
+.intro .row h3 { margin-top: 3px; }
+@media (max-width: 900px) { .hero .wrap { grid-template-columns: minmax(0, 1fr) 160px; } }
+@media (max-width: 600px) { .hero .wrap { grid-template-columns: minmax(0, 1fr); } }
