@@ -487,3 +487,26 @@ a.chip:hover { background: var(--blue); color: #fff; text-decoration: none; }
 .intro .row h3 { margin: 0 0 6px; }
 .intro p { text-align: justify; hyphens: manual; -webkit-hyphens: manual; }
 @media (max-width: 699px) { .intro p { text-align: left; } }
+
+/* v2.6: one text style for running sentences (as in the introduction); straight top line; stronger blue hero */
+.sec > header p:not(.dtitle):not(.open):not(.tally),
+.study > div > p:not([class]),
+.pbody p:not([class]),
+.sys-head p:not([class]),
+.funded p:not([class]) {
+  font-family: var(--serif); font-size: 15.5px; line-height: 1.6; color: var(--text);
+}
+@media (min-width: 700px) {
+  .sec > header p:not(.dtitle):not(.open):not(.tally),
+  .study > div > p:not([class]),
+  .pbody p:not([class]),
+  .sys-head p:not([class]),
+  .funded p:not([class]) { text-align: justify; hyphens: manual; -webkit-hyphens: manual; }
+}
+.top::before { background: var(--ink); height: 3px; }
+.map::before { background: var(--ink); }
+.hero, .top { background: light-dark(#E2EBF7, #15284A); }
+.top { background: color-mix(in srgb, light-dark(#E2EBF7, #15284A) 92%, transparent); border-bottom-color: light-dark(#C9D7EC, #2B3B57); }
+.hero .intro, .hero .intro .row { border-color: light-dark(#C9D7EC, #2B3B57); }
+.hero .interests li, .hero .ids a:not(.main) { border-color: light-dark(#C3D2EA, #2B3B57); }
+@media (min-width: 1000px) { .sec > header p:not(.dtitle):not(.open):not(.tally) { text-align: left; } }
