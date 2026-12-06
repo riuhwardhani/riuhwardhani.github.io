@@ -265,16 +265,16 @@
         <h4 class="sys-group">Manure nutrients in water and soil</h4>
         <figure class="plate" id="sys-rain">
           <header class="ph"><span class="pn">S5</span><h3>Rainfall simulator and runoff plots</h3><span class="pt">Field trial, 2026–27 · ongoing</span></header>
-          <div class="panels">
-            <a class="pnl s5 dia" href="assets/img/sys/rain-design-full.jpg" target="_blank" rel="noopener" aria-label="a · Design: open full size"><img src="assets/img/sys/rain-design.jpg" alt="SketchUp model of six runoff plots with compost piles, water tanks and collection containers" loading="lazy"><span class="pl">a · Design</span></a>
-            <div class="pnl s3"><video src="assets/video/runoff-loop.mp4" poster="assets/img/runoff-poster.jpg" autoplay muted loop playsinline aria-label="Rainfall simulation over covered and open compost piles on runoff plots"></video><span class="pl">b · Simulated rain</span></div>
-            <a class="pnl s4 dia" href="assets/img/sys/rain-control-full.jpg" target="_blank" rel="noopener" aria-label="c · Control: open full size"><img src="assets/img/sys/rain-control.jpg" alt="Wiring of the Arduino six-channel water delivery system and its control workflow" loading="lazy"><span class="pl">c · Control</span></a>
+          <div class="panels rain">
+            <div class="pnl s12 full"><video src="assets/video/runoff-full.mp4" poster="assets/img/sys/rain-video-poster.jpg" autoplay muted loop playsinline aria-label="Simulated rain falling on covered and open compost piles across the six runoff plots"></video><span class="pl">a · Simulated rain</span></div>
+            <a class="pnl s6 dia" href="assets/img/sys/rain-design-full.jpg" target="_blank" rel="noopener" aria-label="b · Design: open full size"><img src="assets/img/sys/rain-design.jpg" alt="SketchUp model of six runoff plots with compost piles, water tanks and collection containers" loading="lazy"><span class="pl">b · Design</span></a>
+            <a class="pnl s6 dia" href="assets/img/sys/rain-control-full.jpg" target="_blank" rel="noopener" aria-label="c · Control: open full size"><img src="assets/img/sys/rain-control.jpg" alt="Wiring of the Arduino six-channel water delivery system and its control workflow" loading="lazy"><span class="pl">c · Control</span></a>
           </div>
           <div class="pbody">
             <div><p>Does covering stockpiled manure keep nutrients out of streams? On six runoff plots, cured cattle-manure compost piles are either covered with a tarp or left open, and the runoff after natural and simulated rain is analysed for nitrogen and phosphorus.</p><p>For the simulated rain, an Arduino opens each plot's solenoid valve, counts the flow-meter pulses and closes the valve when the set volume is reached (c).</p></div>
             <dl class="spec"><dt>Plots</dt><dd>Three covered, three open; 2.3&nbsp;m³ pile on 5.7&nbsp;m²</dd><dt>Analyses</dt><dd>Total nitrogen and phosphorus, total organic carbon, suspended solids; load = concentration × runoff volume</dd><dt>Simulator</dt><dd>Pump, six solenoid valves, flow meters; Arduino</dd><dt>Status</dt><dd>Running; results not yet published</dd></dl>
           </div>
-          <figcaption><b>Figure&nbsp;8.</b> Rainfall simulator and runoff plots: (a) design of the six plots; (b) simulated rain on covered and open piles, November 2026; (c) wiring and control workflow of the water delivery system.</figcaption>
+          <figcaption><b>Figure&nbsp;8.</b> Rainfall simulator and runoff plots: (a) simulated rain on covered and open piles across the six plots, November 2026 (full clip); (b) design of the six plots; (c) wiring and control workflow of the water delivery system.</figcaption>
         </figure>
         <figure class="plate" id="sys-greenhouse">
           <header class="ph"><span class="pn">S6</span><h3>Greenhouse trials</h3><span class="pt">Fertilizer emissions · nutrient mass balance</span></header>
@@ -293,7 +293,7 @@
           <header class="ph"><span class="pn">S7</span><h3>Recirculating reactor rig</h3><span class="pt">Manure nutrient losses</span></header>
           <div class="panels two">
             <a class="pnl s6 dia" href="assets/img/sys/reactor-design-full.jpg" target="_blank" rel="noopener" aria-label="a · Design: open full size"><img src="assets/img/sys/reactor-design.jpg" alt="Diagram of a reactor with manure over soil, a water tank, a pump and a water level sensor" loading="lazy"><span class="pl">a · Design</span></a>
-            <a class="pnl s6" href="assets/img/sys/reactor-built-full.jpg" target="_blank" rel="noopener" aria-label="b · Built: open full size"><img src="assets/img/sys/reactor-built.jpg" alt="Three manure-over-soil reactors with water tanks and pumps on a lab bench" loading="lazy"><span class="pl">b · Built</span></a>
+            <a class="pnl s6" href="assets/img/sys/reactor-built-full.jpg" target="_blank" rel="noopener" aria-label="b · Built: open full size"><img src="assets/img/sys/reactor-built.jpg" alt="Three manure-over-soil reactors on a raised platform, with pumps, numbered water tanks with level sensors and recirculation tubing" loading="lazy"><span class="pl">b · Built</span></a>
           </div>
           <div class="pbody">
             <div><p>This rig evaluates how much nitrogen, phosphorus and carbon is lost from Hanwoo manure over saturated soil. Three manure-over-soil reactors (4.5&nbsp;kg soil, 2.2&nbsp;kg manure) sit under water tanks, pumps and level sensors with microcontroller control.</p><p>Water recirculates through each reactor, so the nutrients can be followed from the manure into the leachate and the soil. The work was presented as <i>Partitioning and mobility of N, P and C losses from Hanwoo manure under simulated saturated basal soil</i>.</p></div>

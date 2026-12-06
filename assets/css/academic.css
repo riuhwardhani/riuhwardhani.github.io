@@ -710,3 +710,16 @@ footer a { color: #fff; }
 /* v2.13: colon column without flex, so subscripts in labels (NH3, N2O) stay inline */
 .spec dt { display: block; position: relative; padding-right: 12px; }
 .spec dt::after { position: absolute; right: 0; top: 0; }
+/* v2.14: whole runoff clip and whole reactor photo, no cropping */
+.pnl.s12 { grid-column: span 12; }
+.panels.rain .pnl.full { height: auto; aspect-ratio: 16 / 9; background: #000; }
+.panels.rain .pnl.full video { object-fit: contain; }
+#sys-reactor .panels.two .pnl { height: auto; }
+#sys-reactor .panels.two .pnl:not(.dia) { aspect-ratio: 4 / 3; }
+#sys-reactor .panels.two .pnl:not(.dia) img { object-fit: contain; background: #fff; }
+#sys-reactor .panels.two .pnl.dia img { height: 100%; }
+@media (max-width: 760px) {
+  .panels.rain .pnl.full video { height: auto; aspect-ratio: 16 / 9; }
+  #sys-reactor .panels.two .pnl:not(.dia) img { aspect-ratio: 4 / 3; height: auto; }
+}
+@media (max-width: 760px) { .panels .pnl.s12 { grid-column: auto; } }
