@@ -612,3 +612,10 @@ footer a { color: #fff; }
   .hero .ids a span { display: none; }
 }
 @media (min-width: 1300px) { #skills .caps h3 { white-space: nowrap; font-size: 15.5px; } }
+/* v2.8.1: interests without dots; arrows on all hero buttons, also on phones */
+.hero .interests li::before { content: none; }
+.hero .interests li { padding: 5px 14px; }
+@media (max-width: 600px) {
+  .hero .ids { grid-template-columns: 0.8fr 1.5fr 0.9fr; }
+  .hero .ids a span { display: inline; margin-left: 4px; }
+}
