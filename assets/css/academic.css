@@ -693,3 +693,13 @@ footer a { color: #fff; }
   .fbody > .fparts li, .fbody > .fparts li:last-child { padding: 12px 14px; border-top: 1px solid light-dark(#DCE3EC, #2B3B57); border-bottom: 1px solid light-dark(#DCE3EC, #2B3B57); }
   .fbody > .fparts .n { width: 28px; height: 28px; font-size: 13px; }
 }
+/* v2.11: six skill groups in three columns */
+#skills .caps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px 32px; border-top: 0; padding-top: 0; }
+@media (max-width: 900px) { #skills .caps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 480px) { #skills .caps { grid-template-columns: minmax(0, 1fr); } }
+.hero .h-card { display: inline-block; width: auto; }
+.hero .h-card .interests { display: grid; grid-template-columns: repeat(2, max-content); gap: 3px 36px; }
+.hero .h-card .interests li::after { content: none !important; }
+@media (max-width: 600px) { .hero .h-card .interests { grid-template-columns: minmax(0, 1fr); gap: 2px; } .hero .h-card { display: block; } }
+.h-card { margin: 16px 0 16px; padding-top: 10px; padding-bottom: 10px; }
+.hero .intro { margin-top: 16px; }
