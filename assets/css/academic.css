@@ -627,3 +627,50 @@ footer a { color: #fff; }
   .hero .interests { flex-direction: column; gap: 2px; }
   .hero .interests li:not(:last-child)::after { content: none; }
 }
+
+/* v2.9: hero head like the defence front page: green kicker, navy name, slate role, white card with a green edge */
+.aff { display: flex; align-items: center; flex-wrap: wrap; gap: 0 12px; margin: 0 0 10px; font-size: 12.5px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--green); line-height: 1.5; }
+.aff::before { content: ""; width: 32px; height: 3px; border-radius: 2px; background: var(--green); }
+.hero h1 { font-size: clamp(40px, 4.4vw, 56px); line-height: 1.02; }
+.role { margin-top: 10px; font-size: clamp(16.5px, 1.45vw, 19px); font-weight: 400; color: light-dark(#1F3A5F, #C9D8EE); }
+.h-card { display: inline-block; max-width: 100%; box-sizing: border-box; margin: 22px 0 20px; padding: 11px 20px 12px 18px; background: light-dark(#fff, #14284A); border: 1px solid light-dark(#DCE3EC, #2B3B57); border-left: 4px solid var(--green); border-radius: 6px; box-shadow: 0 4px 14px -8px rgba(10, 42, 107, .22); }
+.h-card .h-lab { margin: 0 0 4px; }
+.h-card .interests { margin: 0; }
+.h-act { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 22px; }
+.h-act .open { margin: 0; }
+/* film description as a numbered list */
+.fparts { list-style: none; margin: 12px 0 0; padding: 0; }
+.fparts li { display: grid; grid-template-columns: 22px minmax(0, 1fr); padding: 9px 0; border-top: 1px solid light-dark(#DCE3EC, #2B3B57); font-size: 15.5px; line-height: 1.55; color: var(--text); text-align: justify; hyphens: auto; }
+.fparts li:last-child { border-bottom: 1px solid light-dark(#DCE3EC, #2B3B57); }
+.fparts span { font-weight: 700; color: var(--blue); }
+/* section descriptions justified everywhere (hyphenated in the narrow rail so the gaps stay even) */
+.sec > header p:not(.dtitle):not(.open):not(.tally):not(.kick) { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+@media (max-width: 600px) {
+  .h-card { display: block; margin: 18px 0 16px; }
+  .h-act { display: block; }
+  .h-act .open { margin-top: 12px; }
+}
+/* v2.9: film parts as three columns above the video */
+.fbody > .fparts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 28px; margin: 0 0 22px; }
+.fbody > .fparts li { display: block; padding: 12px 0 0; border-top: 2px solid var(--ink); border-bottom: 0; font-size: 15px; }
+.fbody > .fparts li:last-child { border-bottom: 0; }
+.fbody > .fparts span { display: block; font-size: 22px; line-height: 1; margin-bottom: 8px; }
+.film .sec > header p { text-align: left; }
+@media (max-width: 760px) {
+  .fbody > .fparts { grid-template-columns: minmax(0, 1fr); }
+  .fbody > .fparts li { display: grid; grid-template-columns: 24px minmax(0, 1fr); padding: 10px 0; border-top: 1px solid light-dark(#DCE3EC, #2B3B57); }
+  .fbody > .fparts li:last-child { border-bottom: 1px solid light-dark(#DCE3EC, #2B3B57); }
+  .fbody > .fparts span { font-size: 15px; margin: 0; line-height: 1.55; }
+}
+.aff .sep { color: light-dark(#8FB9A3, #5E8F78); }
+@media (max-width: 600px) {
+  .aff .sep { display: none; }
+  .aff { flex-direction: column; align-items: flex-start; }
+  .aff::before { margin-bottom: 4px; }
+  .role .sep { display: none; }
+  .role .phd { display: block; margin-top: 2px; }
+}
+@media (min-width: 1001px) {
+  .sec, .r-head { grid-template-columns: 290px minmax(0, 1fr); column-gap: clamp(32px, 4vw, 60px); }
+  .sec > header p:not(.dtitle):not(.open):not(.tally):not(.kick) { font-size: 15px; word-spacing: -0.02em; }
+}

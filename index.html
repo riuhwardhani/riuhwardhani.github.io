@@ -45,21 +45,25 @@
 <section class="hero deep" aria-labelledby="h-name">
   <div class="wrap">
     <div class="h-head">
-      <p class="aff"><b class="ln">Chungnam National University</b><span class="nw">Livestock Environment Lab</span> · <span class="nw">Daejeon, Korea</span></p>
+      <p class="aff"><span class="nw">Livestock Environment Lab</span><span class="sep" aria-hidden="true">·</span><span class="nw">Chungnam National University</span></p>
       <h1 id="h-name">Riuh Wardhani</h1>
-      <p class="role"><span class="nw">Environmental scientist</span> <span class="nw">and microbiologist</span> · <span class="nw">Ph.D. 2026</span></p>
-      <p class="h-lab">Research interests</p>
-      <ul class="interests" aria-label="Research interests">
-        <li>Ammonia and odor mitigation</li>
-        <li>Waste management</li>
-        <li>Environmental microbiology</li>
-      </ul>
-      <div class="ids">
-        <a class="main" href="assets/cv/Riuh-Wardhani-CV.pdf" target="_blank" rel="noopener" aria-label="CV, PDF (opens in a new tab)">CV <span aria-hidden="true">↗</span></a>
-        <a class="main" href="https://scholar.google.com/citations?user=-PSIYlEAAAAJ" target="_blank" rel="noopener">Google Scholar <span aria-hidden="true">↗</span></a>
-        <a class="main" href="#contact">Email</a>
+      <p class="role"><span class="nw">Environmental scientist</span> <span class="nw">and microbiologist</span><span class="sep" aria-hidden="true"> · </span><span class="nw phd">Ph.D. 2026</span></p>
+      <div class="h-card">
+        <p class="h-lab">Research interests</p>
+        <ul class="interests" aria-label="Research interests">
+          <li>Ammonia and odor mitigation</li>
+          <li>Waste management</li>
+          <li>Environmental microbiology</li>
+        </ul>
       </div>
-      <p class="open"><span class="dot" aria-hidden="true"></span>Open to postdoctoral and academic positions</p>
+      <div class="h-act">
+        <div class="ids">
+          <a class="main" href="assets/cv/Riuh-Wardhani-CV.pdf" target="_blank" rel="noopener" aria-label="CV, PDF (opens in a new tab)">CV <span aria-hidden="true">↗</span></a>
+          <a class="main" href="https://scholar.google.com/citations?user=-PSIYlEAAAAJ" target="_blank" rel="noopener">Google Scholar <span aria-hidden="true">↗</span></a>
+          <a class="main" href="#contact">Email</a>
+        </div>
+        <p class="open"><span class="dot" aria-hidden="true"></span>Open to postdoctoral and academic positions</p>
+      </div>
     </div>
     <figure class="h-photo">
       <div class="mat"><img src="assets/img/portrait.jpg" alt="Portrait of Riuh Wardhani" width="413" height="531"></div>
@@ -78,14 +82,21 @@
   <div class="wrap sec">
     <header>
       <h2 id="h-film">Research overview</h2>
-      <p>A short film in three parts: 1&nbsp;the doctoral dissertation (introduction, methods and main results); 2&nbsp;my work in the Livestock Environment Lab, the instruments I built and the trials on farms and in the greenhouse; 3&nbsp;conferences and awards.</p>
+      <p>A short film in three parts:</p>
     </header>
+    <div class="fbody">
+        <ol class="fparts">
+          <li><span>1</span>The doctoral dissertation: introduction, methods and main results.</li>
+          <li><span>2</span>My work in the Livestock Environment Lab: the instruments I built and the trials on farms and in the greenhouse.</li>
+          <li><span>3</span>Conferences and awards.</li>
+        </ol>
     <figure>
       <video controls preload="metadata" playsinline poster="assets/img/film-poster.jpg">
         <source src="assets/video/research-film.mp4" type="video/mp4">
       </video>
       <figcaption><b>Research overview.</b> Dissertation: <i>Mitigation of odor and greenhouse gas emissions from livestock manure composting using microbial and enzyme-based additives.</i> Riuh Wardhani, Livestock Environment Lab, Chungnam National University, 2026.</figcaption>
     </figure>
+    </div>
   </div>
 </section>
 
@@ -173,7 +184,7 @@
           </div>
           <div class="pbody">
             <div><p>An aluminium frame with transparent walls closes over the compost pile. Air enters at the base, corner fans mix the headspace, and an exhaust fan draws the air past a sampling port.</p><p>The emission rate is the outlet-minus-inlet concentration times the airflow. A CFD model of the chamber shows how the air moves inside, and checks that one sampling port represents the whole pile.</p></div>
-            <dl class="spec"><dt>Size</dt><dd>1.25&nbsp;×&nbsp;1.25&nbsp;×&nbsp;1.4&nbsp;m (pilot)</dd><dt>Recovery test</dt><dd>CH<sub>4</sub> released, &gt;98% recovered</dd><dt>CFD</dt><dd>FreeCAD → OpenFOAM → ParaView; within 2–3% of the test</dd><dt>Used in</dt><dd>dissertation: six 363&nbsp;kg piles, 50&nbsp;days</dd></dl>
+            <dl class="spec"><dt>Size:</dt><dd>1.25&nbsp;×&nbsp;1.25&nbsp;×&nbsp;1.4&nbsp;m (pilot)</dd><dt>Recovery test:</dt><dd>CH<sub>4</sub> released, &gt;98% recovered</dd><dt>CFD:</dt><dd>FreeCAD → OpenFOAM → ParaView; within 2–3% of the test</dd><dt>Used in:</dt><dd>Dissertation pilot trial, six 363&nbsp;kg piles, 50&nbsp;days</dd></dl>
           </div>
           <figcaption><b>Figure&nbsp;3.</b> Dynamic flux chamber: (a) design model; (b) three chambers over compost piles in the CNU test barn; (c) CFD simulation of the airflow inside the chamber (OpenFOAM, particle paths coloured by air speed).</figcaption>
         </figure>
@@ -213,7 +224,7 @@
           </div>
           <div class="pbody">
             <div><p>A Raspberry Pi–controlled monitor draws air from up to five chambers in turn through solenoid valves, and flushes the line between gates.</p><p>In 2026 I added laser NH<sub>3</sub> and CH<sub>4</sub> detectors (Axetris LGD), a Vaisala CO<sub>2</sub> probe and static-pressure sensors. I traced and documented the wiring, and set up calibration and automatic logging.</p></div>
-            <dl class="spec"><dt>Gases</dt><dd>laser NH<sub>3</sub>, CH<sub>4</sub>; electrochemical NH<sub>3</sub>, H<sub>2</sub>S; CO<sub>2</sub>, O<sub>2</sub></dd><dt>Inputs</dt><dd>five gates and a flushing line; two static-pressure channels</dd><dt>Control</dt><dd>Raspberry Pi</dd><dt>Dashboard</dt><dd>valves, fans, calibration and signal tests</dd></dl>
+            <dl class="spec"><dt>Gases:</dt><dd>Laser NH<sub>3</sub>, CH<sub>4</sub>; electrochemical NH<sub>3</sub>, H<sub>2</sub>S; CO<sub>2</sub>, O<sub>2</sub></dd><dt>Inputs:</dt><dd>Five gates and a flushing line; two static-pressure channels</dd><dt>Control:</dt><dd>Raspberry Pi</dd><dt>Dashboard:</dt><dd>Valves, fans, calibration and signal tests</dd></dl>
           </div>
           <figcaption><b>Figure&nbsp;4.</b> OMS-100 multi-gas monitor: (a) control cabinet with the added laser NH<sub>3</sub> detector; (b) wiring diagram; (c) dashboard with live readings for five gates.</figcaption>
         </figure>
@@ -227,7 +238,7 @@
           </div>
           <div class="pbody">
             <div><p>Five wind sensors on a frame are swept across the outlet of a pig-house exhaust fan. A dashboard shows and logs all five channels live, with a zero-wind calibration for each sensor.</p><p>The readings build a map of air speed over the fan face (c): fast in the centre, slow at the edges. Averaged over the outlet area, they give the ventilation rate needed to turn gas concentrations into emission rates.</p></div>
-            <dl class="spec"><dt>Sensors</dt><dd>five wind sensors, Arduino</dd><dt>Logging</dt><dd>live web dashboard, per-sensor zero</dd><dt>Output</dt><dd>air-speed map, about 90&nbsp;×&nbsp;90&nbsp;cm</dd><dt>Site</dt><dd>mechanically ventilated pig house, 2026</dd></dl>
+            <dl class="spec"><dt>Sensors:</dt><dd>Five wind sensors, Arduino</dd><dt>Logging:</dt><dd>Live web dashboard, per-sensor zero</dd><dt>Output:</dt><dd>Air-speed map, about 90&nbsp;×&nbsp;90&nbsp;cm</dd><dt>Site:</dt><dd>Mechanically ventilated pig house, 2026</dd></dl>
           </div>
           <figcaption><b>Figure&nbsp;5.</b> Ventilation airflow array (Sweap): (a) measuring at an exhaust fan in the pig barn; (b) the live five-sensor monitor; (c) air-speed map across the fan outlet (colour scale: air speed).</figcaption>
         </figure>
@@ -239,7 +250,7 @@
           </div>
           <div class="pbody">
             <div><p>Slurry stored under a slatted floor releases ammonia, hydrogen sulfide and odor into the pig house. Plastic balls floating on the slurry cover part of its surface and slow these emissions.</p><p>In the laboratory, ball covers over about half of the slurry surface cut ammonia emissions by 54% over 125&nbsp;days. On a pig farm, a room with covers is now compared with a room without them, to reduce odor and greenhouse gas emissions from the pig house.</p></div>
-            <dl class="spec"><dt>Laboratory</dt><dd>NH<sub>3</sub> −54% (p&nbsp;&lt;&nbsp;0.05), H<sub>2</sub>S −23% (n.s.); 125&nbsp;days</dd><dt>Covers</dt><dd>4&nbsp;cm plastic balls, about 52% of the surface</dd><dt>Farm</dt><dd>treatment room 457 pigs; control room 475 pigs</dd><dt>Papers</dt><dd><i>Sustainability</i> 2025; <i>J. Anim. Environ. Sci.</i> 2025 (co-author)</dd></dl>
+            <dl class="spec"><dt>Laboratory:</dt><dd>NH<sub>3</sub> −54% (p&nbsp;&lt;&nbsp;0.05), H<sub>2</sub>S −23% (n.s.); 125&nbsp;days</dd><dt>Covers:</dt><dd>4&nbsp;cm plastic balls, about 52% of the surface</dd><dt>Farm:</dt><dd>Treatment room 457 pigs; control room 475 pigs</dd><dt>Papers:</dt><dd><i>Sustainability</i> 2025; <i>J. Anim. Environ. Sci.</i> 2025 (co-author)</dd></dl>
           </div>
           <figcaption><b>Figure&nbsp;6.</b> Floating covers: (a) plastic ball covers on the slurry under the slatted floor of the treatment room; (b) the treatment room (457 pigs) and the control room (475 pigs, one week older), with their fan settings.</figcaption>
         </figure>
@@ -251,7 +262,7 @@
           </div>
           <div class="pbody">
             <div><p>The panels are installed in the pig barn under the slatted floor, to separate solids from liquid. Without them, feces and urine fall into the same pit, where urease quickly turns urea into ammonia.</p><p>The rows hold the solids at 5° while the urine drains. One lever then turns all 18 rows to 90° to drop the solids into the pit before it is cleaned.</p></div>
-            <dl class="spec"><dt>Boards</dt><dd>18 HDPE rows, 230&nbsp;×&nbsp;3&nbsp;mm</dd><dt>Positions</dt><dd>5° collecting · 90° emptying</dd><dt>Drive</dt><dd>one hand lever, cranks, drive bar</dd><dt>Frame</dt><dd>Al 30&nbsp;×&nbsp;30, six modules of three rows</dd></dl>
+            <dl class="spec"><dt>Boards:</dt><dd>18 HDPE rows, 230&nbsp;×&nbsp;3&nbsp;mm</dd><dt>Positions:</dt><dd>5° collecting · 90° emptying</dd><dt>Drive:</dt><dd>One hand lever, cranks, drive bar</dd><dt>Frame:</dt><dd>Al 30&nbsp;×&nbsp;30, six modules of three rows</dd></dl>
           </div>
           <figcaption><b>Figure&nbsp;7.</b> Flip-panel floor: (a) design v19, animated from the Blender model: all 18 rows turn from 5° to 90° and back; (b) fabricated panel rows.</figcaption>
         </figure>
@@ -265,7 +276,7 @@
           </div>
           <div class="pbody">
             <div><p>Does covering stockpiled manure keep nutrients out of streams? On six runoff plots, cured cattle-manure compost piles are either covered with a tarp or left open, and the runoff after natural and simulated rain is analysed for nitrogen and phosphorus.</p><p>For the simulated rain, an Arduino opens each plot's solenoid valve, counts the flow-meter pulses and closes the valve when the set volume is reached (c).</p></div>
-            <dl class="spec"><dt>Plots</dt><dd>three covered, three open; 2.3&nbsp;m³ pile on 5.7&nbsp;m²</dd><dt>Analyses</dt><dd>T-N, T-P, TOC, SS; load = concentration × runoff volume</dd><dt>Simulator</dt><dd>pump, six solenoid valves, flow meters; Arduino</dd><dt>Status</dt><dd>running; results not yet published</dd></dl>
+            <dl class="spec"><dt>Plots:</dt><dd>Three covered, three open; 2.3&nbsp;m³ pile on 5.7&nbsp;m²</dd><dt>Analyses:</dt><dd>T-N, T-P, TOC, SS; load = concentration × runoff volume</dd><dt>Simulator:</dt><dd>Pump, six solenoid valves, flow meters; Arduino</dd><dt>Status:</dt><dd>Running; results not yet published</dd></dl>
           </div>
           <figcaption><b>Figure&nbsp;8.</b> Rainfall simulator and runoff plots: (a) design of the six plots; (b) simulated rain on covered and open piles, November 2026; (c) wiring and control workflow of the water delivery system.</figcaption>
         </figure>
@@ -278,7 +289,7 @@
           </div>
           <div class="pbody">
             <div><p><b>Surface or injection.</b> Twenty-four soil reactors under dynamic chambers, sampled by the OMS-100, compared two liquid fertilizers, two soil moistures (40 and 70% WFPS) and surface versus injected application at the same nitrogen rate.</p><p><b>Korean cabbage.</b> Cabbage is grown with fertilizers based on nitrogen, phosphorus, chemical additives and manure compost. Growth is measured, and a mass balance follows each nutrient into the plant, the soil and the leachate.</p></div>
-            <dl class="spec"><dt>NH<sub>3</sub></dt><dd>−64% when injected (preliminary)</dd><dt>N<sub>2</sub>O</dt><dd>26× higher in wet soil (70 vs 40% WFPS)</dd><dt>Cabbage</dt><dd>N and P in plant, soil and leachate</dd><dt>Status</dt><dd>fertilizer trial Nov 2026, not yet published; cabbage trial running</dd></dl>
+            <dl class="spec"><dt>NH<sub>3</sub>:</dt><dd>−64% when injected (preliminary)</dd><dt>N<sub>2</sub>O:</dt><dd>26× higher in wet soil (70 vs 40% WFPS)</dd><dt>Cabbage:</dt><dd>N and P in plant, soil and leachate</dd><dt>Status:</dt><dd>Fertilizer trial Nov 2026, not yet published; cabbage trial running</dd></dl>
           </div>
           <figcaption><b>Figure&nbsp;9.</b> Greenhouse trials: (a) 24 soil reactors with chambers and sampling lines, and the OMS-100 (front right), November 2026; (b) growing container with a leachate outlet (design); (c) Korean cabbage in the greenhouse.</figcaption>
         </figure>
@@ -290,7 +301,7 @@
           </div>
           <div class="pbody">
             <div><p>This rig evaluates how much nitrogen, phosphorus and carbon is lost from Hanwoo manure over saturated soil. Three manure-over-soil reactors (4.5&nbsp;kg soil, 2.2&nbsp;kg manure) sit under water tanks, pumps and level sensors with microcontroller control.</p><p>Water recirculates through each reactor, so the nutrients can be followed from the manure into the leachate and the soil. The work was presented as <i>Partitioning and mobility of N, P and C losses from Hanwoo manure under simulated saturated basal soil</i>.</p></div>
-            <dl class="spec"><dt>Reactors</dt><dd>three, 27&nbsp;×&nbsp;22&nbsp;cm</dd><dt>Layers</dt><dd>soil 4.5&nbsp;kg, manure 2.2&nbsp;kg</dd><dt>Control</dt><dd>pumps and level sensors, microcontroller</dd><dt>Presented</dt><dd>AAAP 2026, Hanoi (poster, 1st Prize)</dd></dl>
+            <dl class="spec"><dt>Reactors:</dt><dd>Three, 27&nbsp;×&nbsp;22&nbsp;cm</dd><dt>Layers:</dt><dd>Soil 4.5&nbsp;kg, manure 2.2&nbsp;kg</dd><dt>Control:</dt><dd>Pumps and level sensors, microcontroller</dd><dt>Presented:</dt><dd>AAAP 2026, Hanoi (poster, 1st Prize)</dd></dl>
           </div>
           <figcaption><b>Figure&nbsp;10.</b> Recirculating reactor rig: (a) design of one reactor with its water loop; (b) the three reactors on the laboratory bench.</figcaption>
         </figure>
