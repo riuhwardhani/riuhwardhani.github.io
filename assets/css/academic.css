@@ -510,3 +510,30 @@ a.chip:hover { background: var(--blue); color: #fff; text-decoration: none; }
 .hero .intro, .hero .intro .row { border-color: light-dark(#C9D7EC, #2B3B57); }
 .hero .interests li, .hero .ids a:not(.main) { border-color: light-dark(#C3D2EA, #2B3B57); }
 @media (min-width: 1000px) { .sec > header p:not(.dtitle):not(.open):not(.tally) { text-align: left; } }
+
+/* v2.7: interests read as topics (soft pills under a label), profiles read as buttons; elegant blue hero */
+.h-lab { margin: 18px 0 8px; font-size: 11.5px; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; color: var(--green); }
+.h-head .interests { margin: 0 0 20px; gap: 6px 8px; }
+.hero .interests li { border: 0; border-radius: 999px; background: light-dark(rgba(10, 42, 107, .07), rgba(241, 245, 251, .08)); color: var(--ink); font-weight: 500; padding: 5px 13px; }
+.hero .interests li::before { content: ""; display: inline-block; width: 6px; height: 6px; margin: 0 8px 2px 0; border-radius: 50%; background: var(--green); }
+.hero .ids a:not(.main) { background: #fff; border-color: light-dark(#B9CBE6, #2B3B57); box-shadow: 0 1px 2px rgba(10, 42, 107, .08); }
+.ids a span { margin-left: 5px; font-size: 12px; opacity: .7; }
+.hero { background: light-dark(linear-gradient(180deg, #D3E0F4 0%, #E4ECF8 55%, #EDF2FA 100%), linear-gradient(180deg, #13284B, #182E52)); }
+.top { background: color-mix(in srgb, light-dark(#D3E0F4, #13284B) 94%, transparent); border-bottom-color: light-dark(#BFD0EA, #2B3B57); }
+.hero .intro, .hero .intro .row { border-color: light-dark(#C4D3EA, #2B3B57); }
+@media (max-width: 600px) {
+  .h-lab { margin-top: 16px; }
+  .ids { gap: 8px; }
+  .ids a { flex: 1 1 calc(50% - 4px); justify-content: center; }
+  .open { margin-top: 14px; }
+}
+@media (max-width: 600px) {
+  /* education and award rows on phones: year on top, title bold, place muted; no repeated labels */
+  .stack tr { gap: 2px; padding: 14px 0; }
+  .stack td, #awards table.stack td { padding: 0; }
+  .stack td::before { content: none; }
+  .stack td.n { font-size: 12.5px; font-weight: 600; letter-spacing: .04em; color: var(--blue); }
+  .stack td:nth-child(2) { font-size: 15.5px; font-weight: 600; color: var(--ink); }
+  .stack td:nth-child(3) { font-size: 14px; color: var(--muted); }
+  .stack td:nth-child(3) .ln:first-child { color: var(--text); }
+}
