@@ -44,9 +44,10 @@
       es.forEach((e) => {
         if (!e.isIntersecting) return;
         links.forEach((a) => a.classList.remove("active"));
-        const a = map.get(e.target.id); if (a) a.classList.add("active");
+        const a = map.get(e.target.dataset.nav || e.target.id); if (a) a.classList.add("active");
       });
     }, { rootMargin: "-45% 0px -50% 0px" });
     map.forEach((_, id) => { const s = document.getElementById(id); if (s) io.observe(s); });
+    document.querySelectorAll("section[data-nav]").forEach((s) => io.observe(s));   // Lab projects lights up "Research"
   }
 })();

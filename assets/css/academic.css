@@ -518,8 +518,6 @@ a.chip:hover { background: var(--blue); color: #fff; text-decoration: none; }
 .hero .interests li::before { content: ""; display: inline-block; width: 6px; height: 6px; margin: 0 8px 2px 0; border-radius: 50%; background: var(--green); }
 .hero .ids a:not(.main) { background: #fff; border-color: light-dark(#B9CBE6, #2B3B57); box-shadow: 0 1px 2px rgba(10, 42, 107, .08); }
 .ids a span { margin-left: 5px; font-size: 12px; opacity: .7; }
-.hero { background: light-dark(linear-gradient(180deg, #D3E0F4 0%, #E4ECF8 55%, #EDF2FA 100%), linear-gradient(180deg, #13284B, #182E52)); }
-.top { background: color-mix(in srgb, light-dark(#D3E0F4, #13284B) 94%, transparent); border-bottom-color: light-dark(#BFD0EA, #2B3B57); }
 .hero .intro, .hero .intro .row { border-color: light-dark(#C4D3EA, #2B3B57); }
 @media (max-width: 600px) {
   .h-lab { margin-top: 16px; }
@@ -537,3 +535,80 @@ a.chip:hover { background: var(--blue); color: #fff; text-decoration: none; }
   .stack td:nth-child(3) { font-size: 14px; color: var(--muted); }
   .stack td:nth-child(3) .ln:first-child { color: var(--text); }
 }
+
+/* v2.8: the defence deck's front page: Arial, near-white to pale blue, navy titles, green kicker, navy-blue footer band */
+:root {
+  --sans: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  --serif: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  --deck-1: light-dark(#FBFBFD, #101F3A);
+  --deck-2: light-dark(#F3F4F9, #132546);
+  --deck-3: light-dark(#D9E4F2, #18305A);
+  --field: light-dark(#F3F4F9, #132546);
+}
+body { letter-spacing: 0; }
+h1, h2, h3 { font-weight: 700; letter-spacing: -0.01em; }
+.hero { background: linear-gradient(180deg, var(--deck-1) 0%, var(--deck-2) 55%, var(--deck-3) 100%); }
+.top { background: color-mix(in srgb, var(--deck-1) 92%, transparent); border-bottom-color: light-dark(#DCE3EC, #2B3B57); }
+.hero .intro, .hero .intro .row { border-color: light-dark(#C9D8EE, #2B3B57); }
+.film { background: var(--deck-1); }
+.aff { font-size: 14px; color: var(--muted); line-height: 1.5; }
+.aff b { color: var(--ink); font-weight: 700; letter-spacing: .03em; text-transform: uppercase; font-size: 14.5px; }
+.hero h1 { font-weight: 700; letter-spacing: -0.015em; }
+.role { font-weight: 700; }
+.hero .interests li { font-weight: 400; background: light-dark(rgba(10, 42, 107, .06), rgba(241, 245, 251, .08)); }
+.hero .ids a.main { background: var(--blue); border-color: var(--blue); color: #fff; font-weight: 700; box-shadow: 0 1px 2px rgba(10, 42, 107, .18); }
+.hero .ids a.main:hover { background: var(--ink); border-color: var(--ink); }
+.ids a span { opacity: .85; }
+/* Research: one heading, two parts */
+.r-head { display: grid; grid-template-columns: 250px minmax(0, 1fr); column-gap: clamp(32px, 5vw, 72px); align-items: end; padding-bottom: clamp(28px, 3vw, 40px); margin-bottom: clamp(36px, 4vw, 56px); border-bottom: 1px solid var(--line); }
+.r-head h2 { font-size: clamp(34px, 3.6vw, 46px); }
+.parts { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.parts a { display: grid; grid-template-columns: auto 1fr; column-gap: 14px; padding: 14px 18px; background: var(--field); border: 1px solid var(--line); border-left: 4px solid var(--green); color: var(--text); height: 100%; box-sizing: border-box; transition: border-color .2s ease, background .2s ease; }
+.parts a:hover { text-decoration: none; background: light-dark(#EAF0F8, #18305A); }
+.parts .no { grid-row: span 2; font-size: 22px; font-weight: 700; color: var(--blue); line-height: 1.1; }
+.parts b { color: var(--ink); font-size: 17px; }
+.parts .d { font-size: 13.5px; color: var(--muted); line-height: 1.45; margin-top: 2px; }
+.kick { display: flex; align-items: center; gap: 10px; margin: 0 0 10px !important; font-size: 12.5px !important; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--green) !important; text-align: left !important; font-family: var(--sans) !important; }
+.kick::before { content: ""; width: 28px; height: 3px; border-radius: 2px; background: var(--green); }
+.kick span { color: var(--blue); }
+#dissertation, .part2 { scroll-margin-top: 80px; }
+.part2 { border-top: 0; padding-top: clamp(24px, 3vw, 40px); }
+.part2 > .wrap { border-top: 1px solid var(--line); padding-top: clamp(40px, 5vw, 72px); }
+/* Skills: own section */
+#skills .caps { margin-top: 0; }
+/* footer like the deck's bottom band */
+footer { background: linear-gradient(90deg, #0A2A6B 0%, #173E8C 55%, #1F5FBF 100%); color: #DCE6F5; border-top: 3px solid var(--green); }
+footer a { color: #fff; }
+@media (max-width: 1000px) { .r-head { grid-template-columns: minmax(0, 1fr); row-gap: 18px; } }
+@media (max-width: 600px) {
+  .parts { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .hero .ids { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .hero .ids a { padding: 0 6px; font-size: 13.5px; text-align: center; }
+}
+/* v2.8 hero: keep everything to the end of the intro in the first view at 1440 × 780 */
+.hero { padding-top: clamp(20px, 2.2vw, 30px); }
+.aff { margin-bottom: 6px; }
+.hero h1 { font-size: clamp(36px, 3.9vw, 50px); }
+.role { margin-top: 6px; }
+.h-lab { margin: 14px 0 7px; }
+.h-head .interests { margin: 0 0 14px; }
+.open { margin-top: 10px; }
+.intro { margin-top: clamp(16px, 1.8vw, 22px); }
+.intro .row { padding-top: 12px; padding-bottom: 12px; }
+.intro p { margin-bottom: 0; }
+.sec > header p.dtitle span { color: var(--muted); }
+.intro p { font-size: 16px; line-height: 1.6; }
+#research { padding-bottom: clamp(16px, 2vw, 28px); }
+@media (min-width: 700px) {
+  .aff b.ln { display: inline; }
+  .aff b.ln::after { content: "·"; margin: 0 8px; color: var(--muted); font-weight: 400; }
+}
+.intro .row { padding-top: 9px; padding-bottom: 9px; }
+.intro p { line-height: 1.55; }
+.ids a { min-height: 38px; }
+.h-lab { margin-top: 12px; }
+@media (max-width: 600px) {
+  .hero .ids a { font-size: 13px; padding: 0 4px; white-space: nowrap; }
+  .hero .ids a span { display: none; }
+}
+@media (min-width: 1300px) { #skills .caps h3 { white-space: nowrap; font-size: 15.5px; } }
