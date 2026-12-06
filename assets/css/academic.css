@@ -723,3 +723,11 @@ footer a { color: #fff; }
   #sys-reactor .panels.two .pnl:not(.dia) img { aspect-ratio: 4 / 3; height: auto; }
 }
 @media (max-width: 760px) { .panels .pnl.s12 { grid-column: auto; } }
+
+/* v2.18: full-width result chart under a study's text, above its papers */
+.study figure.result { grid-column: 1 / -1; }
+.study a.chart { display: block; }
+.study a.chart .frame.fit img { max-height: none; }
+.study a.chart:hover .frame { border-color: var(--blue); }
+.study a.chart:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+@media (max-width: 760px) { .study figure.result { order: 0; } }
