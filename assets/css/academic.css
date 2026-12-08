@@ -731,3 +731,6 @@ footer a { color: #fff; }
 .study a.chart:hover .frame { border-color: var(--blue); }
 .study a.chart:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
 @media (max-width: 760px) { .study figure.result { order: 0; } }
+
+/* v2.21: square photo panel keeps its square crop on phones */
+@media (max-width: 760px) { .pnl.sq img { aspect-ratio: 1 / 1; } }
