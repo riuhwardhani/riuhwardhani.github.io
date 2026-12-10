@@ -726,6 +726,7 @@ footer a { color: #fff; }
 
 /* v2.18: full-width result chart under a study's text, above its papers */
 .study figure.result { grid-column: 1 / -1; }
+.study figure.setup video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #fff; border: 1px solid var(--line); }
 .study a.chart { display: block; }
 .study a.chart .frame.fit img { max-height: none; }
 .study a.chart:hover .frame { border-color: var(--blue); }
