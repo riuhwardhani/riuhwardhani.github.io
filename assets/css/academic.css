@@ -736,3 +736,15 @@ footer a { color: #fff; }
 
 /* v2.21: square photo panel keeps its square crop on phones */
 @media (max-width: 760px) { .pnl.sq img { aspect-ratio: 1 / 1; } }
+
+/* v2.28: S4 design panel = 20 s clip of the pen-area mapping film (16:9), fabricated photo beside it */
+.s8 { grid-column: span 8; }
+#sys-flip .panels.pen .pnl { height: auto; }
+#sys-flip .pnl.vid { aspect-ratio: 16 / 9; background: #000; }
+#sys-flip .pnl.vid video { object-fit: contain; }
+@media (max-width: 760px) {
+  #sys-flip .pnl.vid video { height: 100%; }
+}
+@media (min-width: 761px) {
+  #sys-flip .panels.pen .pnl.s4 img { position: absolute; inset: 0; }
+}
