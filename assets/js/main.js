@@ -1,4 +1,5 @@
-// Academic site v1: mobile menu, email address assembly and copy button. No dependencies.
+// Academic site: mobile menu, email address assembly, copy button, section underline, and (v3.0) the hero
+// film stage: a muted trailer loops until "Watch" or a chapter is pressed, then the full film plays. No dependencies.
 (() => {
   const btn = document.querySelector(".menu");
   const nav = document.getElementById("nav");
@@ -49,5 +50,64 @@
     }, { rootMargin: "-45% 0px -50% 0px" });
     map.forEach((_, id) => { const s = document.getElementById(id); if (s) io.observe(s); });
     document.querySelectorAll("section[data-nav]").forEach((s) => io.observe(s));   // Lab projects lights up "Research"
+  }
+
+  // header e-mail (v3.0)
+  document.querySelectorAll("a.hm").forEach((a) => {
+    const m = `${a.dataset.u}@${a.dataset.d}`; a.href = `mailto:${m}`; const b = a.querySelector("b"); if (b) b.textContent = m;
+  });
+
+  // hero film stage (v3.0)
+  const stage = document.querySelector("[data-stage]");
+  if (stage) {
+    const teaser = stage.querySelector("video.teaser");
+    const fno = document.querySelector("[data-fno]"), ftitle = document.querySelector("[data-ftitle]");
+    const chaps = [...document.querySelectorAll(".chap button")];
+    const CUT = 6.75;   // the pig-house shot ends here (make_teaser.py)
+    const SHOTS = [["01 / 02", "Odor and GHG mitigation in pig housing"],
+                   ["02 / 02", "Evaluation of additives for odor and GHG mitigation in composting"]];
+    let shot = -1, film = null;
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (teaser) {
+      if (reduce) { teaser.removeAttribute("autoplay"); teaser.pause(); }
+      teaser.addEventListener("timeupdate", () => {
+        const k = teaser.currentTime < CUT ? 0 : 1;
+        if (k !== shot && !film) { shot = k; fno.textContent = SHOTS[k][0]; ftitle.textContent = SHOTS[k][1]; }
+      });
+      if ("IntersectionObserver" in window && !reduce) {
+        new IntersectionObserver((es) => es.forEach((e) => {
+          if (film) return; if (e.isIntersecting) teaser.play().catch(() => {}); else teaser.pause();
+        }), { threshold: 0.2 }).observe(stage);
+      }
+    }
+    const mark = () => {
+      if (!film) return; const t = film.currentTime;
+      chaps.forEach((b, i) => {
+        const a = +b.dataset.play, z = chaps[i + 1] ? +chaps[i + 1].dataset.play : 1e9;
+        b.classList.toggle("cur", t >= a - 0.5 && t < z - 0.5);
+      });
+    };
+    const start = (t) => {
+      if (!film) {
+        if (teaser) { teaser.pause(); teaser.remove(); }
+        film = document.createElement("video");
+        film.controls = true; film.playsInline = true; film.preload = "auto";
+        film.poster = "assets/img/film-poster.jpg";
+        film.setAttribute("aria-label", "Research overview film");
+        film.innerHTML = '<source src="assets/video/research-film.mp4" type="video/mp4">';
+        stage.appendChild(film); stage.classList.add("on");
+        fno.textContent = "Research overview · 2:53";
+        ftitle.textContent = "Doctoral research, lab projects, conferences and awards";
+        film.addEventListener("timeupdate", mark);
+      }
+      const go = () => { film.currentTime = t; film.play().catch(() => {}); };
+      if (film.readyState >= 1) go(); else film.addEventListener("loadedmetadata", go, { once: true });
+      film.focus({ preventScroll: true });
+    };
+    stage.addEventListener("click", (e) => { if (!film) { e.preventDefault(); start(0); } });
+    document.querySelectorAll("[data-play]").forEach((b) => b.addEventListener("click", (e) => {
+      e.stopPropagation(); start(+b.dataset.play);
+      if (b.closest(".chap") && window.innerWidth < 981) stage.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "center" });
+    }));
   }
 })();
