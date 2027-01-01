@@ -984,3 +984,9 @@ body::before { background: #fff; }
 }
 .open .dot { margin-left: 4px; }
 @media (max-width: 980px) { .nav { align-items: stretch; } .nav a { text-align: left; } }
+
+/* v3.1: 3D runoff film in plate S5 (1280 x 720 film + credit strip) */
+.panels.rain .pnl.film3d { height: auto; aspect-ratio: 1280 / 758; background: #fff; }
+.panels.rain .pnl.film3d video { height: 100%; aspect-ratio: auto; object-fit: contain; }
+/* the font draws "(c)" as a copyright sign; panel letters in the captions must stay letters */
+body { font-variant-ligatures: none; font-feature-settings: "liga" 0, "calt" 0, "dlig" 0; }

@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap">
-<link rel="stylesheet" href="assets/css/academic.css?v=3.0">
+<link rel="stylesheet" href="assets/css/academic.css?v=3.2">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Riuh Wardhani",
  "jobTitle":"Environmental scientist and microbiologist",
@@ -280,17 +280,19 @@
         </figure>
         <h4 class="sys-group">Manure nutrients in water and soil</h4>
         <figure class="plate" id="sys-rain">
-          <header class="ph"><span class="pn">S5</span><h3>Rainfall simulator and runoff plots</h3><span class="pt">Field trial, 2026–27 · ongoing</span></header>
+          <header class="ph"><span class="pn">S5</span><h3>Rainfall simulator and runoff plots</h3><span class="pt">Field trial, October–December 2026</span></header>
           <div class="panels rain">
-            <div class="pnl s12 full"><video src="assets/video/runoff-full.mp4" poster="assets/img/sys/rain-video-poster.jpg" autoplay muted loop playsinline aria-label="Simulated rain falling on covered and open compost piles across the six runoff plots"></video><span class="pl">a · Simulated rain</span></div>
-            <a class="pnl s6 dia" href="assets/img/sys/rain-design-full.jpg" target="_blank" rel="noopener" aria-label="b · Design: open full size"><img src="assets/img/sys/rain-design.jpg" alt="SketchUp model of six runoff plots with compost piles, water tanks and collection containers" loading="lazy"><span class="pl">b · Design</span></a>
-            <a class="pnl s6 dia" href="assets/img/sys/rain-control-full.jpg" target="_blank" rel="noopener" aria-label="c · Control: open full size"><img src="assets/img/sys/rain-control.jpg" alt="Wiring of the Arduino six-channel water delivery system and its control workflow" loading="lazy"><span class="pl">c · Control</span></a>
+            <div class="pnl s12 film3d"><video src="assets/video/runoff-3d.mp4" poster="assets/img/sys/runoff-3d-poster.jpg" data-inview muted loop playsinline preload="none" aria-label="3D film of the runoff experiment: water supply, simulated rain on covered and open compost piles, a section through two piles, and the tanks that collect surface and subsurface runoff"></video><span class="pl">a · 3D film</span></div>
+            <div class="pnl s12 full"><video src="assets/video/runoff-full.mp4" poster="assets/img/sys/rain-video-poster.jpg" autoplay muted loop playsinline aria-label="Simulated rain falling on covered and open compost piles across the six runoff plots"></video><span class="pl">b · In the field</span></div>
+            <a class="pnl s4 dia" href="assets/img/sys/rain-design-full.jpg" target="_blank" rel="noopener" aria-label="c · Design: open full size"><img src="assets/img/sys/rain-design.jpg" alt="SketchUp model of six runoff plots with compost piles, water tanks and collection containers" loading="lazy"><span class="pl">c · Design</span></a>
+            <a class="pnl s4 dia" href="assets/img/sys/rain-pumps-full.jpg" target="_blank" rel="noopener" aria-label="d · Pumps and flow meters: open full size"><img src="assets/img/sys/rain-pumps.jpg" alt="3D model of three pumps with flow meters on a box beside the water tank" loading="lazy"><span class="pl">d · Pumps and flow meters</span></a>
+            <a class="pnl s4 dia" href="assets/img/sys/rain-controller-full.jpg" target="_blank" rel="noopener" aria-label="e · Controller: open full size"><img src="assets/img/sys/rain-controller.jpg" alt="3D model of the controller in a clear-lid box and its power supply on a pallet" loading="lazy"><span class="pl">e · Controller</span></a>
           </div>
           <div class="pbody">
-            <div><p>Does covering stockpiled manure keep nutrients out of streams? On six runoff plots, I cover cured cattle-manure compost piles with a tarp or leave them open, and analyse the runoff after natural and simulated rain for nitrogen and phosphorus.</p><p>For the simulated rain, an Arduino opens each plot's solenoid valve, counts the flow-meter pulses and closes the valve when the set volume is reached (c).</p></div>
-            <dl class="spec"><dt>My role</dt><dd>Lead and coordinator: design, build, field trial, data analysis</dd><dt>Plots</dt><dd>Three covered, three open; 2.3&nbsp;m³ pile on 5.7&nbsp;m²</dd><dt>Analyses</dt><dd>Total nitrogen and phosphorus, total organic carbon, suspended solids; load = concentration × runoff volume</dd><dt>Simulator</dt><dd>Pump, six solenoid valves, flow meters; Arduino</dd><dt>Status</dt><dd>Running; results not yet published</dd></dl>
+            <div><p>Does covering stockpiled manure keep nutrients out of streams? On six runoff plots, I covered cured cattle-manure compost piles with a tarp or left them open, and analysed the runoff after natural and simulated rain for nitrogen and phosphorus. The 3D film (a) follows the water from the supply tanks to the runoff tanks.</p><p>For the simulated rain, one controller runs a pump for each plot, and a flow meter on every line measures the flow rate (d, e).</p></div>
+            <dl class="spec"><dt>My role</dt><dd>Lead and coordinator: design, build, field trial, data analysis</dd><dt>Plots</dt><dd>Three covered, three open; pile about 2.1&nbsp;×&nbsp;1.8&nbsp;m and 0.6&nbsp;m high on a 2.6&nbsp;×&nbsp;2.2&nbsp;m plot</dd><dt>Analyses</dt><dd>Total nitrogen and phosphorus, total organic carbon, suspended solids; load = concentration × runoff volume</dd><dt>Simulator</dt><dd>Controller, one pump, flow meter and sprinkler per plot</dd><dt>Status</dt><dd>Field trial completed; results not yet published</dd></dl>
           </div>
-          <figcaption><b>Figure&nbsp;10.</b> Rainfall simulator and runoff plots: (a) simulated rain on covered and open piles across the six plots, November 2026 (full clip); (b) design of the six plots; (c) wiring and control workflow of the water delivery system.</figcaption>
+          <figcaption><b>Figure&nbsp;10.</b> Rainfall simulator and runoff plots: (a) 3D film of the experiment, modelled in Blender from site photos (flow paths and water levels are illustrative; the plots are drawn closer to the tanks than on site); (b) simulated rain on covered and open piles across the six plots, November 2026 (full clip); (c) design of the six plots; (d) pumps and flow meters and (e) controller and power supply, from the same 3D model.</figcaption>
         </figure>
         <figure class="plate" id="sys-greenhouse">
           <header class="ph"><span class="pn">S6</span><h3>Greenhouse trials</h3><span class="pt">Fertilizer emissions · nutrient mass balance</span></header>
@@ -595,6 +597,6 @@
   <div class="wrap"><span>© 2026 Riuh Wardhani</span><span>Updated December 2026</span></div>
 </footer>
 
-<script src="assets/js/main.js?v=3.0" defer></script>
+<script src="assets/js/main.js?v=3.2" defer></script>
 </body>
 </html>

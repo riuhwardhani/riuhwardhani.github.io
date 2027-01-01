@@ -57,6 +57,12 @@
     const m = `${a.dataset.u}@${a.dataset.d}`; a.href = `mailto:${m}`; const b = a.querySelector("b"); if (b) b.textContent = m;
   });
 
+  // films that load and play only while in view (v3.1); with reduced motion they wait for the visitor
+  document.querySelectorAll("video[data-inview]").forEach((v) => {
+    if (!("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) { v.controls = true; return; }
+    new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) v.play().catch(() => { v.controls = true; }); else v.pause(); }), { threshold: 0.35 }).observe(v);
+  });
+
   // hero film stage (v3.0)
   const stage = document.querySelector("[data-stage]");
   if (stage) {
@@ -94,7 +100,7 @@
         film.controls = true; film.playsInline = true; film.preload = "auto";
         film.poster = "assets/img/film-poster.jpg";
         film.setAttribute("aria-label", "Research overview film");
-        film.innerHTML = '<source src="assets/video/research-film.mp4" type="video/mp4">';
+        film.innerHTML = '<source src="assets/video/research-film.mp4?v=3.2" type="video/mp4">';
         stage.appendChild(film); stage.classList.add("on");
         fno.textContent = "Research overview · 2:53";
         ftitle.textContent = "Doctoral research, lab projects, conferences and awards";
